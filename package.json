@@ -10,7 +10,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.5.14",
 		"@octokit/core": "^7.0.8",
-		"@octokit/openapi-types": "^29.0.1",
+		"@octokit/openapi-types": "^30.0.0",
 		"@octokit/plugin-rest-endpoint-methods": "^18.0.0",
 		"@types/node": "^26.6.3",
 		"typescript": "^7.0.2"
