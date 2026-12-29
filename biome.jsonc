@@ -62,7 +62,7 @@
 				"noJsxLiterals": "off",
 				"noNestedTernary": "off",
 				"noTernary": "off",
-				"useConsistentTestIt": "off",
+				// "useConsistentTestIt": "off", // FIXME: needed in later versions
 				"useConsistentTypeDefinitions": {
 					"level": "on",
 					"options": {
