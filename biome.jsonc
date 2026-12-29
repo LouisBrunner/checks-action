@@ -62,6 +62,7 @@
 				"noJsxLiterals": "off",
 				"noNestedTernary": "off",
 				"noTernary": "off",
+				"useConsistentTestIt": "off",
 				"useConsistentTypeDefinitions": {
 					"level": "on",
 					"options": {
