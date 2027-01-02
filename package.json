@@ -8,7 +8,7 @@
 	},
 	"description": "GitHub Action which wraps calls to GitHub Checks API",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@octokit/core": "^7.0.8",
 		"@octokit/openapi-types": "^30.0.0",
 		"@octokit/plugin-rest-endpoint-methods": "^18.0.0",
